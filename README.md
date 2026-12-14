@@ -65,13 +65,13 @@ My research interests include **retrieval-augmented generation and AI agents**. 
   <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="./assets/activity-mobile-still.svg">
   <source media="(max-width: 680px)" srcset="./assets/activity-mobile.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity-still.svg">
-  <img src="./assets/activity.svg" width="100%" alt="14 Dec 2025 – 13 Dec 2026. 448 GitHub contributions on 47 days. 6 public project repositories excluding forks and this profile.">
+  <img src="./assets/activity.svg" width="100%" alt="15 Dec 2025 – 14 Dec 2026. 451 GitHub contributions on 47 days. 6 public project repositories excluding forks and this profile.">
 </picture>
 
 <details>
 <summary>Activity totals and languages by repository</summary>
 
-14 Dec 2025 – 13 Dec 2026. 448 GitHub contributions on 47 days. 6 public project repositories excluding forks and this profile.
+15 Dec 2025 – 14 Dec 2026. 451 GitHub contributions on 47 days. 6 public project repositories excluding forks and this profile.
 
 Each cell represents a day. Taller columns mean more contributions. Amber marks the busiest days. The calendar includes all contribution types visible on my public profile.
 
