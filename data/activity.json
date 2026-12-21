@@ -1,12 +1,5 @@
 {
   "daily": {
-    "2025-12-15": 0,
-    "2025-12-16": 0,
-    "2025-12-17": 0,
-    "2025-12-18": 0,
-    "2025-12-19": 0,
-    "2025-12-20": 0,
-    "2025-12-21": 0,
     "2025-12-22": 0,
     "2025-12-23": 0,
     "2025-12-24": 0,
@@ -364,9 +357,26 @@
     "2026-12-11": 0,
     "2026-12-12": 12,
     "2026-12-13": 12,
-    "2026-12-14": 0
+    "2026-12-14": 0,
+    "2026-12-15": 28,
+    "2026-12-16": 9,
+    "2026-12-17": 0,
+    "2026-12-18": 0,
+    "2026-12-19": 0,
+    "2026-12-20": 0,
+    "2026-12-21": 0
   },
   "languages": {
+    "Bookwise": {
+      "CSS": 9929,
+      "JavaScript": 1080,
+      "Python": 70349
+    },
+    "CredIntel": {
+      "CSS": 8220,
+      "Jupyter Notebook": 3661,
+      "Python": 56257
+    },
     "Freelance-Marketplace-System": {
       "CSS": 38727,
       "JavaScript": 38863,
@@ -382,18 +392,10 @@
       "Python": 282604,
       "TypeScript": 50304
     },
-    "Loan-Approval-Prediction-System": {
-      "Jupyter Notebook": 3661,
-      "Python": 42995
-    },
     "Movie.Recommendation-movieLens_dataset": {
       "Jupyter Notebook": 1458259,
       "Perl": 716,
       "Shell": 643
-    },
-    "Personalized-Book-Recommendation-Engine": {
-      "Jupyter Notebook": 793441,
-      "Python": 11804
     },
     "Student-Performance-Factors": {
       "Jupyter Notebook": 3025216
